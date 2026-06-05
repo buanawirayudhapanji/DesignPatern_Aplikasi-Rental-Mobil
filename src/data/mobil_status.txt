@@ -1,0 +1,3 @@
+Toyota Fortuner | true
+Toyota Avanza | true
+Honda Civic | true
